@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Primeiro Site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--Cabeçalho da pagina-->
+    <header>
+        <!--Area do menu de navegação-->
+        <nav class="menu">
+            <ul>
+                <!--Menu com links para outras paginas-->
+                <li><a href=""> inicio </a></li>
+                <li><a href=""> Sobre </a></li>
+                <li><a href=""> Serviços </a></li>
+                <li><a href=""> Portifólio </a></li>
+                <li><a href=""> Contato </a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" >     
+        <!---Sessão Banner / HERO-->
+
+                  <!--Imagem do banner-->
+            <img src="taylor.jpg"alt=""> 
+        </section>
+        <!--seção sobre nós-->
+        <section id="sobre" class="sobre">
+            <!--Conatiner principal que organiza a imagem e p texto 
+         lado a lado-->
+            <div class="container-sobre">
+                <!--Coluna da imagem -->
+                <div class="class sobre-imagem"></div>
+                <!--imagem representando a equipe ou empresa-->
+                
+                <img src="taylor-swift.avif"   alt="">
+
+                <div class="sobre-texto">
+                    <h2>Sobre nós</h2>
+                    <p>somos uma equipe apaixonada por tecnologia, inovação!
+                        Criamos projetos digitais com foco em design, performance e experiência do usuário
+                    </p>
+                    <h3> Nossos valores</h3>
+                    <!-- Container para os cards de valores-->
+                    <div class="valores">
+                        <div class="valor-card">
+                            <h4>Inovação</h4>
+                            <p>Buscamos sempre soluções criativas
+                                e modernas para nossos projetos</p>
+                        </div>
+
+                        <div class="valor-card">
+                            <h4>Qualidade</h4>
+                            <p>Entregamos produtos confiaveis,
+                                com atenção aos detalhes</p>
+                        </div>
+                        <div class="valor-card">
+                            <h4>Colaboração</h4>
+                            <p>Trabalhamos em equipe, compartilhado conhecimento
+                                e ideias</p>
+                        </div>
+                        <div class="valor-card">
+                            <h4>Responsablidade</h4>
+                            <p>Cumprimos prazos e assumimos compromissos
+                                com nossos clientes</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contato-form" id="Contato">
+              <!--titulo e dexcriçao-->
+             <h2>Entre em contato</h2>
+             <p>Preencha o formulario abaixo e entraremos em contato</p>
+             <form action="" method="post">
+                  <!--campo nome-->
+                  <div>
+                    <label for="nome">Nome</label>
+                    <input type="text" nome="nome" id="nome"placeholder="Seu nome" required> 
+                      </div>
+                    <!--campo email-->
+                    <div>
+                        <label for="email">E-mail:</label>
+                        <input type="email" nome="email" id="email" placeholder="Seu E-mail"required>
+                    </div>
+                    <!--campo assunto-->
+                    <div>
+                        <label for="assunto">Assunto:</label>
+                        <input type="text" nome="assunto" id="assunto" placeholder="Assunto da mensagem"required>
+                    </div>
+                    <!--area de texto para mensagem-->
+                    <div>
+                        <p>Escreva a mensagem</p>
+                       <textarea name="Mensagem" id="Mensagem" rows="S" placeholder="Escreva sua mensagem" required></textarea>
+                    </div>
+                    <button type="submit">Enviar</button> 
+             </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;2026 - exemplo de site </p>
+    </footer>
+</body>
+
+</html>
